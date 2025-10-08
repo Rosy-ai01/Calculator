@@ -139,6 +139,10 @@ const page = () => {
   ];
 
   const copingtiles=[
+        {
+      label: "Select tile",
+      value: "tiles",
+    },
     {
       
       label: "600 mm",
@@ -295,9 +299,6 @@ const page = () => {
               value={value}
               className="p-3 text-black w-full outline-black outline-solid outline-[1.5px] rounded-md "
             >
-                <option value="" disabled>
-    Select tile length
-  </option>
               {copingtiles.map((tiles) => (
                 <option key={tiles.value} value={tiles.value}>
                   {tiles.label}
